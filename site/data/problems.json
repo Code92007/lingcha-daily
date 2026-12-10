@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T10:02:57.026173+08:00",
+  "generatedAt": "2026-12-11T01:33:24.721059+08:00",
   "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-  "revision": 24056,
+  "revision": 24063,
   "problems": [
     {
       "key": "cf:2156:D",
@@ -13623,6 +13623,36 @@
     }
   ],
   "pending": [
+    {
+      "date": "2026-12-10",
+      "before": [
+        {
+          "key": "cf:2156:D",
+          "id": "CF2156D",
+          "platform": "cf",
+          "url": "https://codeforces.com/problemset/problem/2156/D",
+          "difficulty": "1800.0",
+          "tags": "[交互],[构造]",
+          "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
+          "row": 2,
+          "date": "2026-12-10"
+        }
+      ],
+      "after": [
+        {
+          "key": "cf:2155:D",
+          "id": "CF2155D",
+          "platform": "cf",
+          "url": "https://codeforces.com/problemset/problem/2155/D",
+          "difficulty": "1800.0",
+          "tags": "[交互],[构造]",
+          "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
+          "row": 2,
+          "date": "2026-12-10"
+        }
+      ],
+      "id": "72d745336edf32310d43ba24"
+    },
     {
       "date": "2026-11-05",
       "before": [
