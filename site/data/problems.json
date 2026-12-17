@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-17T04:39:40.569925+08:00",
+  "generatedAt": "2026-12-17T12:08:15.225041+08:00",
   "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-  "revision": 24111,
+  "revision": 24122,
   "problems": [
+    {
+      "key": "cf:1592:D",
+      "id": "CF1592D",
+      "platform": "cf",
+      "url": "https://codeforces.com/problemset/problem/1592/D",
+      "difficulty": "2300.0",
+      "tags": "[交互],[树],[DFS 序],[二分]",
+      "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
+      "row": 2,
+      "date": "2026-12-17"
+    },
     {
       "key": "cf:2135:B",
       "id": "CF2135B",
@@ -13702,7 +13713,7 @@
           "difficulty": "1800.0",
           "tags": "[交互],[构造]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 6,
+          "row": 7,
           "date": "2026-12-10"
         }
       ],
@@ -13754,7 +13765,7 @@
           "difficulty": "",
           "tags": "[线段树],[Lazy 线段树],[扫描线]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 31,
+          "row": 32,
           "date": "2026-11-05"
         }
       ],
@@ -13784,7 +13795,7 @@
           "difficulty": "洛谷蓝",
           "tags": "[DP],[背包],[0-1 背包],[状态设计]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 50,
+          "row": 51,
           "date": "2026-10-09"
         }
       ],
@@ -13814,7 +13825,7 @@
           "difficulty": "~CF1215",
           "tags": "[前缀和],[滑动窗口],[同余]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 109,
+          "row": 110,
           "date": "2026-07-20"
         },
         {
@@ -13825,7 +13836,7 @@
           "difficulty": "~CF1215",
           "tags": "[前缀和],[滑动窗口],[同余]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 109,
+          "row": 110,
           "date": "2026-07-20"
         }
       ],
@@ -13855,7 +13866,7 @@
           "difficulty": "1800.0",
           "tags": "[树],[直径],[差分]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 161,
+          "row": 162,
           "date": "2026-05-07"
         }
       ],
@@ -13885,7 +13896,7 @@
           "difficulty": "2900.0",
           "tags": "[贪心],[博弈]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 205,
+          "row": 206,
           "date": "2026-03-06"
         },
         {
@@ -13896,7 +13907,7 @@
           "difficulty": "2900.0",
           "tags": "[贪心],[博弈]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 205,
+          "row": 206,
           "date": "2026-03-06"
         }
       ],
@@ -13926,7 +13937,7 @@
           "difficulty": "1400.0",
           "tags": "[分治],[位运算]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 423,
+          "row": 424,
           "date": "2025-05-06"
         },
         {
@@ -13937,7 +13948,7 @@
           "difficulty": "1400.0",
           "tags": "[分治],[位运算]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 423,
+          "row": 424,
           "date": "2025-05-06"
         }
       ],
@@ -13967,7 +13978,7 @@
           "difficulty": "2133 (CF2324)",
           "tags": "[贪心],[反悔贪心],[反悔堆],[有序集合],[并查集],[数组并查集]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 490,
+          "row": 491,
           "date": "2025-01-31"
         },
         {
@@ -13978,7 +13989,7 @@
           "difficulty": "2133 (CF2324)",
           "tags": "[贪心],[反悔贪心],[反悔堆],[有序集合],[并查集],[数组并查集]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 490,
+          "row": 491,
           "date": "2025-01-31"
         }
       ],
@@ -14008,7 +14019,7 @@
           "difficulty": "1400.0",
           "tags": "[离线]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 493,
+          "row": 494,
           "date": "2025-01-28"
         },
         {
@@ -14019,7 +14030,7 @@
           "difficulty": "1400.0",
           "tags": "[离线]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 493,
+          "row": 494,
           "date": "2025-01-28"
         }
       ],
@@ -14049,7 +14060,7 @@
           "difficulty": "2200.0",
           "tags": "[线段树],[动态开点线段树],[有序集合]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 515,
+          "row": 516,
           "date": "2024-12-27"
         },
         {
@@ -14060,7 +14071,7 @@
           "difficulty": "2200.0",
           "tags": "[线段树],[动态开点线段树],[有序集合]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 515,
+          "row": 516,
           "date": "2024-12-27"
         }
       ],
@@ -14090,7 +14101,7 @@
           "difficulty": "2100.0",
           "tags": "[最短路],[次短路],[BFS],[DP]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 601,
+          "row": 602,
           "date": "2024-08-29"
         },
         {
@@ -14101,7 +14112,7 @@
           "difficulty": "2100.0",
           "tags": "[最短路],[次短路],[BFS],[DP]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 601,
+          "row": 602,
           "date": "2024-08-29"
         }
       ],
@@ -14131,7 +14142,7 @@
           "difficulty": "1300.0",
           "tags": "[贪心]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 609,
+          "row": 610,
           "date": "2024-08-19"
         },
         {
@@ -14142,7 +14153,7 @@
           "difficulty": "1300.0",
           "tags": "[贪心]",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 609,
+          "row": 610,
           "date": "2024-08-19"
         }
       ],
@@ -14172,7 +14183,7 @@
           "difficulty": "1300.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 639,
+          "row": 640,
           "date": "2024-07-08"
         },
         {
@@ -14183,7 +14194,7 @@
           "difficulty": "1300.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 639,
+          "row": 640,
           "date": "2024-07-08"
         },
         {
@@ -14194,7 +14205,7 @@
           "difficulty": "1300.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 639,
+          "row": 640,
           "date": "2024-07-08"
         }
       ],
@@ -14224,7 +14235,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 665,
+          "row": 666,
           "date": "2024-05-31"
         },
         {
@@ -14235,7 +14246,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 665,
+          "row": 666,
           "date": "2024-05-31"
         }
       ],
@@ -14265,7 +14276,7 @@
           "difficulty": "",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 670,
+          "row": 671,
           "date": "2024-05-24"
         },
         {
@@ -14276,7 +14287,7 @@
           "difficulty": "",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 670,
+          "row": 671,
           "date": "2024-05-24"
         }
       ],
@@ -14306,7 +14317,7 @@
           "difficulty": "2300\n实际 2000",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 671,
+          "row": 672,
           "date": "2024-05-23"
         },
         {
@@ -14317,7 +14328,7 @@
           "difficulty": "2300\n实际 2000",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 671,
+          "row": 672,
           "date": "2024-05-23"
         }
       ],
@@ -14347,7 +14358,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 686,
+          "row": 687,
           "date": "2024-05-02"
         },
         {
@@ -14358,7 +14369,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 686,
+          "row": 687,
           "date": "2024-05-02"
         }
       ],
@@ -14388,7 +14399,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 694,
+          "row": 695,
           "date": "2024-04-22"
         },
         {
@@ -14399,7 +14410,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 694,
+          "row": 695,
           "date": "2024-04-22"
         },
         {
@@ -14410,7 +14421,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 694,
+          "row": 695,
           "date": "2024-04-22"
         }
       ],
@@ -14451,7 +14462,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 705,
+          "row": 706,
           "date": "2024-04-05"
         },
         {
@@ -14462,7 +14473,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 705,
+          "row": 706,
           "date": "2024-04-05"
         },
         {
@@ -14473,7 +14484,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 705,
+          "row": 706,
           "date": "2024-04-05"
         }
       ],
@@ -14503,7 +14514,7 @@
           "difficulty": "1600.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 707,
+          "row": 708,
           "date": "2024-04-03"
         },
         {
@@ -14514,7 +14525,7 @@
           "difficulty": "1600.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 707,
+          "row": 708,
           "date": "2024-04-03"
         }
       ],
@@ -14544,7 +14555,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 726,
+          "row": 727,
           "date": "2024-03-07"
         },
         {
@@ -14555,7 +14566,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 726,
+          "row": 727,
           "date": "2024-03-07"
         },
         {
@@ -14566,7 +14577,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 726,
+          "row": 727,
           "date": "2024-03-07"
         }
       ],
@@ -14596,7 +14607,7 @@
           "difficulty": "1200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 754,
+          "row": 755,
           "date": "2024-01-29"
         },
         {
@@ -14607,7 +14618,7 @@
           "difficulty": "1200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 754,
+          "row": 755,
           "date": "2024-01-29"
         }
       ],
@@ -14637,7 +14648,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 799,
+          "row": 800,
           "date": "2023-11-27"
         },
         {
@@ -14648,7 +14659,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 799,
+          "row": 800,
           "date": "2023-11-27"
         }
       ],
@@ -14678,7 +14689,7 @@
           "difficulty": "2700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 810,
+          "row": 811,
           "date": "2023-11-10"
         },
         {
@@ -14689,7 +14700,7 @@
           "difficulty": "2700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 810,
+          "row": 811,
           "date": "2023-11-10"
         }
       ],
@@ -14719,7 +14730,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 819,
+          "row": 820,
           "date": "2023-10-30"
         },
         {
@@ -14730,7 +14741,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 819,
+          "row": 820,
           "date": "2023-10-30"
         }
       ],
@@ -14760,7 +14771,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 831,
+          "row": 832,
           "date": "2023-10-12"
         },
         {
@@ -14771,7 +14782,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 831,
+          "row": 832,
           "date": "2023-10-12"
         }
       ],
@@ -14801,7 +14812,7 @@
           "difficulty": "1845.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 851,
+          "row": 852,
           "date": "2023-09-14"
         },
         {
@@ -14812,7 +14823,7 @@
           "difficulty": "1845.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 851,
+          "row": 852,
           "date": "2023-09-14"
         }
       ],
@@ -14842,7 +14853,7 @@
           "difficulty": "787.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 854,
+          "row": 855,
           "date": "2023-09-11"
         },
         {
@@ -14853,7 +14864,7 @@
           "difficulty": "787.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 854,
+          "row": 855,
           "date": "2023-09-11"
         }
       ],
@@ -14883,7 +14894,7 @@
           "difficulty": "1619.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 856,
+          "row": 857,
           "date": "2023-09-07"
         },
         {
@@ -14894,7 +14905,7 @@
           "difficulty": "1619.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 856,
+          "row": 857,
           "date": "2023-09-07"
         }
       ],
@@ -14924,7 +14935,7 @@
           "difficulty": "792.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 863,
+          "row": 864,
           "date": "2023-08-29"
         },
         {
@@ -14935,7 +14946,7 @@
           "difficulty": "792.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 863,
+          "row": 864,
           "date": "2023-08-29"
         }
       ],
@@ -14965,7 +14976,7 @@
           "difficulty": "1673.0",
           "tags": "从集合论到位运算，常见位运算技巧分类总结！",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 871,
+          "row": 872,
           "date": "2023-08-17"
         },
         {
@@ -14976,7 +14987,7 @@
           "difficulty": "1673.0",
           "tags": "从集合论到位运算，常见位运算技巧分类总结！",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 871,
+          "row": 872,
           "date": "2023-08-17"
         }
       ],
@@ -15017,7 +15028,7 @@
           "difficulty": "1341.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 877,
+          "row": 878,
           "date": "2023-08-09"
         },
         {
@@ -15028,7 +15039,7 @@
           "difficulty": "1341.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 877,
+          "row": 878,
           "date": "2023-08-09"
         },
         {
@@ -15039,7 +15050,7 @@
           "difficulty": "1341.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 877,
+          "row": 878,
           "date": "2023-08-09"
         }
       ],
@@ -15069,7 +15080,7 @@
           "difficulty": "1700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 887,
+          "row": 888,
           "date": "2023-07-26"
         },
         {
@@ -15080,7 +15091,7 @@
           "difficulty": "1700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 887,
+          "row": 888,
           "date": "2023-07-26"
         }
       ],
@@ -15110,7 +15121,7 @@
           "difficulty": "1400.0",
           "tags": "状态机 DP",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 895,
+          "row": 896,
           "date": "2023-07-17"
         },
         {
@@ -15121,7 +15132,7 @@
           "difficulty": "1400.0",
           "tags": "状态机 DP",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 895,
+          "row": 896,
           "date": "2023-07-17"
         }
       ],
@@ -15151,7 +15162,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 915,
+          "row": 916,
           "date": "2023-06-19"
         },
         {
@@ -15162,7 +15173,7 @@
           "difficulty": "1400.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 915,
+          "row": 916,
           "date": "2023-06-19"
         }
       ],
@@ -15192,7 +15203,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 926,
+          "row": 927,
           "date": "2023-06-02"
         },
         {
@@ -15203,7 +15214,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 926,
+          "row": 927,
           "date": "2023-06-02"
         }
       ],
@@ -15233,7 +15244,7 @@
           "difficulty": "1500.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 949,
+          "row": 950,
           "date": "2023-05-02"
         },
         {
@@ -15244,7 +15255,7 @@
           "difficulty": "1500.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 949,
+          "row": 950,
           "date": "2023-05-02"
         }
       ],
@@ -15274,7 +15285,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 985,
+          "row": 986,
           "date": "2023-03-13"
         },
         {
@@ -15285,7 +15296,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 985,
+          "row": 986,
           "date": "2023-03-13"
         }
       ],
@@ -15315,7 +15326,7 @@
           "difficulty": "1700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 990,
+          "row": 991,
           "date": "2023-03-06"
         },
         {
@@ -15326,7 +15337,7 @@
           "difficulty": "1700.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 990,
+          "row": 991,
           "date": "2023-03-06"
         }
       ],
@@ -15356,7 +15367,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1024,
+          "row": 1025,
           "date": "2023-01-17"
         },
         {
@@ -15367,7 +15378,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1024,
+          "row": 1025,
           "date": "2023-01-17"
         },
         {
@@ -15378,7 +15389,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1024,
+          "row": 1025,
           "date": "2023-01-17"
         }
       ],
@@ -15408,7 +15419,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1033,
+          "row": 1034,
           "date": "2023-01-04"
         },
         {
@@ -15419,7 +15430,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1033,
+          "row": 1034,
           "date": "2023-01-04"
         }
       ],
@@ -15449,7 +15460,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1091,
+          "row": 1092,
           "date": "2022-10-14"
         },
         {
@@ -15460,7 +15471,7 @@
           "difficulty": "2200.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1091,
+          "row": 1092,
           "date": "2022-10-14"
         }
       ],
@@ -15490,7 +15501,7 @@
           "difficulty": "1900.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1101,
+          "row": 1102,
           "date": "2022-10-01"
         },
         {
@@ -15501,7 +15512,7 @@
           "difficulty": "1900.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1101,
+          "row": 1102,
           "date": "2022-10-01"
         }
       ],
@@ -15531,7 +15542,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1106,
+          "row": 1107,
           "date": "2022-09-26"
         },
         {
@@ -15542,7 +15553,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1106,
+          "row": 1107,
           "date": "2022-09-26"
         }
       ],
@@ -15572,7 +15583,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1124,
+          "row": 1125,
           "date": "2022-08-31"
         },
         {
@@ -15583,7 +15594,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1124,
+          "row": 1125,
           "date": "2022-08-31"
         }
       ],
@@ -15613,7 +15624,7 @@
           "difficulty": "1700.0",
           "tags": "@hqzture 说可以 O(n)，原理见 \nhttps://leetcode.cn/problems/total-hamming-distance/solution/onwei-yun-suan-by-hqztrue-z5oo/\nhttps://zhuanlan.zhihu.com/p/72730434",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1137,
+          "row": 1138,
           "date": "2022-08-12"
         },
         {
@@ -15624,7 +15635,7 @@
           "difficulty": "1700.0",
           "tags": "@hqzture 说可以 O(n)，原理见 \nhttps://leetcode.cn/problems/total-hamming-distance/solution/onwei-yun-suan-by-hqztrue-z5oo/\nhttps://zhuanlan.zhihu.com/p/72730434",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1137,
+          "row": 1138,
           "date": "2022-08-12"
         }
       ],
@@ -15654,7 +15665,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1176,
+          "row": 1177,
           "date": "2022-06-21"
         },
         {
@@ -15665,7 +15676,7 @@
           "difficulty": "1800.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1176,
+          "row": 1177,
           "date": "2022-06-21"
         }
       ],
@@ -15695,7 +15706,7 @@
           "difficulty": "1500.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1206,
+          "row": 1207,
           "date": "2022-05-10"
         },
         {
@@ -15706,7 +15717,7 @@
           "difficulty": "1500.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1206,
+          "row": 1207,
           "date": "2022-05-10"
         }
       ],
@@ -15736,7 +15747,7 @@
           "difficulty": "2000.0",
           "tags": "群主写的 KMP 文章\n\nhttps://www.zhihu.com/question/21923021/answer/37475572",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1216,
+          "row": 1217,
           "date": "2022-04-27"
         },
         {
@@ -15747,7 +15758,7 @@
           "difficulty": "2000.0",
           "tags": "群主写的 KMP 文章\n\nhttps://www.zhihu.com/question/21923021/answer/37475572",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1216,
+          "row": 1217,
           "date": "2022-04-27"
         }
       ],
@@ -15777,7 +15788,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1217,
+          "row": 1218,
           "date": "2022-04-26"
         },
         {
@@ -15788,7 +15799,7 @@
           "difficulty": "2000.0",
           "tags": "",
           "source": "https://docs.qq.com/sheet/DWGFoRGVZRmxNaXFz?tab=BB08J2",
-          "row": 1217,
+          "row": 1218,
           "date": "2022-04-26"
         }
       ],
@@ -15798,34 +15809,34 @@
   "skipped": [
     {
       "date": "2023-06-16",
-      "row": 916,
+      "row": 917,
       "reason": "原表题目栏无可识别题目链接"
     },
     {
       "date": "2022-04-15",
-      "row": 1224,
+      "row": 1225,
       "reason": "原表题目栏无可识别题目链接"
     },
     {
       "date": "2022-04-13",
-      "row": 1226,
-      "reason": "原表题目栏无可识别题目链接"
-    },
-    {
-      "date": "2022-04-12",
       "row": 1227,
       "reason": "原表题目栏无可识别题目链接"
     },
     {
-      "date": "2022-04-11",
+      "date": "2022-04-12",
       "row": 1228,
       "reason": "原表题目栏无可识别题目链接"
     },
     {
-      "date": "2022-04-08",
+      "date": "2022-04-11",
       "row": 1229,
+      "reason": "原表题目栏无可识别题目链接"
+    },
+    {
+      "date": "2022-04-08",
+      "row": 1230,
       "reason": "原表题目栏无可识别题目链接"
     }
   ],
-  "sourceRows": 1230
+  "sourceRows": 1231
 }
